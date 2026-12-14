@@ -176,9 +176,33 @@ class Ifsatser
         }
 
 
+    // prov muntligt
+        // 3    lvl pick level system
+        // 1&2  -> 3
+        //ReadLine()
+        int clearedFloors = 0; //  
+        Console.WriteLine($"vilken lvl or floor (you need the previous stage unlocked) \n you have cleared level {clearedFloors}?");
 
+        bool[] levelCleared = { true , true ,false ,true , false };
 
+        int choosenFloor = int.Parse(Console.ReadLine());
+        // om du väljer 2 men inte har 1, du måste göra den först
+        if (choosenFloor <= clearedFloors + 1)
+        {
+            Console.WriteLine($"YOu choose lvl {choosenFloor} ...LETS GO PLAY");
 
+            bool cleared = true;
+            if (cleared)
+            {
+                clearedFloors = choosenFloor; //sätter 
+                Console.WriteLine("YOU WIN!!!");
+            }
+
+        }
+        else
+        {
+            Console.WriteLine("You cant go there because you havn't cleared the previous lvl");
+        }
 
 
 
