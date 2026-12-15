@@ -19,16 +19,16 @@ _o_
 
 
 
- Console.Write("hej");
- Console.Write("san\n");
- Console.WriteLine("san");
- Console.Write("san\n");
- Console.WriteLine("san");
- Console.Write("san\n");
- Console.WriteLine("san");
- Console.Write("san\n");
- Console.WriteLine("san");
- Console.WriteLine(@"
+        Console.Write("hej");
+        Console.Write("san\n");
+        Console.WriteLine("san");
+        Console.Write("san\n");
+        Console.WriteLine("san");
+        Console.Write("san\n");
+        Console.WriteLine("san");
+        Console.Write("san\n");
+        Console.WriteLine("san");
+        Console.WriteLine(@"
     _______
    /      /,
   /      //
@@ -39,13 +39,13 @@ _o_
 
 
 
- //Casting (converter datatyper)
+        //Casting (converter datatyper)
 
         int x = 25;
-        string siffra = 25.ToString(); 
+        string siffra = 25.ToString();
         siffra = 25 + "";
         //P arentess
-        
+
         //E xponent
 
         //M ultiplikation
@@ -53,14 +53,14 @@ _o_
 
         //A ddition
         //S ubtraktion
-Console.WriteLine( 1+2*2);
-Console.WriteLine( (1+2)*2);
+        Console.WriteLine(1 + 2 * 2);
+        Console.WriteLine((1 + 2) * 2);
 
-Console.WriteLine( 1+1+"hej");
-Console.WriteLine( "hej"+(1+1));
+        Console.WriteLine(1 + 1 + "hej");
+        Console.WriteLine("hej" + (1 + 1));
 
 
- 
+
         Console.WriteLine(x + "");   // konkatinerar
         Console.WriteLine(25.ToString()); // en metod som converterar
 
@@ -72,7 +72,7 @@ Console.WriteLine( "hej"+(1+1));
         double doub = 56.99999d;
         i = (int)doub;
 
-        doub = i;   
+        doub = i;
 
         Console.WriteLine(i);
         Console.WriteLine(doub);
@@ -92,33 +92,33 @@ Console.WriteLine( "hej"+(1+1));
         //int amountOfOranges = 5;
 
 
-string adress = "yxgatan 5";
-int spacePos= adress.IndexOf(' ');
-Console.WriteLine(spacePos);
-string[] adressArray = adress.Split(' ');
+        string adress = "yxgatan 5";
+        int spacePos = adress.IndexOf(' ');
+        Console.WriteLine(spacePos);
+        string[] adressArray = adress.Split(' ');
 
-int nr =  int.Parse(adressArray[1]);
+        int nr = int.Parse(adressArray[1]);
 
-Console.WriteLine(adress);
-Console.WriteLine(adressArray[0]);
-Console.WriteLine(nr);
+        Console.WriteLine(adress);
+        Console.WriteLine(adressArray[0]);
+        Console.WriteLine(nr);
 
-// villkor / conditions
-// regler som ger true / false
+        // villkor / conditions
+        // regler som ger true / false
 
-// == likamed jämn för vänster sida / högersida
-Console.WriteLine( 1 == 2);
-Console.WriteLine( "hej" == "Hej");
-Console.WriteLine( 2 == 1 + 1 );
+        // == likamed jämn för vänster sida / högersida
+        Console.WriteLine(1 == 2);
+        Console.WriteLine("hej" == "Hej");
+        Console.WriteLine(2 == 1 + 1);
 
-//   >  större än     < mindre än
-Console.WriteLine( 2 > 5 );
+        //   >  större än     < mindre än
+        Console.WriteLine(2 > 5);
 
-//   >=  större än eller lika med    <= mindre än eller lika med  
-Console.WriteLine( 5 >= 5 );
+        //   >=  större än eller lika med    <= mindre än eller lika med  
+        Console.WriteLine(5 >= 5);
 
-// !=   inte likamed
-Console.WriteLine( "Alrik" != "eric" );
+        // !=   inte likamed
+        Console.WriteLine("Alrik" != "eric");
 
 
 

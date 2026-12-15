@@ -176,14 +176,14 @@ class Ifsatser
         }
 
 
-    // prov muntligt
+        // prov muntligt
         // 3    lvl pick level system
         // 1&2  -> 3
         //ReadLine()
         int clearedFloors = 0; //  
         Console.WriteLine($"vilken lvl or floor (you need the previous stage unlocked) \n you have cleared level {clearedFloors}?");
 
-        bool[] levelCleared = { true , true ,false ,true , false };
+        bool[] levelCleared = { true, true, false, true, false };
 
         int choosenFloor = int.Parse(Console.ReadLine());
         // om du väljer 2 men inte har 1, du måste göra den först
@@ -206,7 +206,31 @@ class Ifsatser
 
 
 
-    }
+
+
+        System.Console.WriteLine("what´s your name?");
+        string name = Console.ReadLine();
+
+        System.Console.WriteLine($"\nhi, {name}");
+        Next();
+        System.Console.WriteLine($"\n???\nWe need your help {name}");
+        Next();
+        System.Console.WriteLine("\n???\n ENEMYS ARE APPROCHING!!!");
+        Next();
+        System.Console.WriteLine($"\n you got an sword!");
+        Next();
+        static void Next()
+        {
+            while (Console.ReadKey(true).Key != ConsoleKey.Spacebar) ;
+            {
+
+            }
+        }
+
+
+
+
+}
 
 
 

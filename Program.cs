@@ -105,9 +105,9 @@ string  text ;
 // vad är skillnaden mellan en parameter och en variabel?
 
 
-MyFunction( 2 , "hej"); 
+/* MyFunction( 2 , "hej"); 
 
-MyFunction( 12 , "tjenare"); 
+MyFunction( 12 , "tjenare");  */
 
 //                                     |
 //                                     v
