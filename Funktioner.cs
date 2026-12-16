@@ -10,6 +10,9 @@ class Funktioner
         {
             Console.WriteLine(args[i]);
         }
+
+
+  
         //Funktioner är grupper med instruktioner som har ett namn
         //Deklarera/definera en metod/funktion som heter Test
         int foo = 5;
